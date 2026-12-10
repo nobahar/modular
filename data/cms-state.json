@@ -1,0 +1,163 @@
+{
+  "siteSettings": {
+    "siteTitle": "سازه‌پرس",
+    "navLinks": [
+      {
+        "label": "صفحه اصلی",
+        "href": "#top"
+      },
+      {
+        "label": "ماژول‌ها",
+        "href": "#modules-view"
+      },
+      {
+        "label": "مقالات",
+        "href": "#featured-articles"
+      },
+      {
+        "label": "تماس",
+        "href": "#newsletter-cta"
+      }
+    ],
+    "primaryCtaLabel": "مدیریت ماژول‌ها",
+    "primaryCtaHref": "#admin",
+    "footerText": "ساخته‌شده با معماری ماژولار سازه‌پرس · متصل به مخزن گیت‌هاب پروژه",
+    "githubRepo": {
+      "mode": "project-repo",
+      "owner": "sazehpress",
+      "repo": "sazehpress-modules",
+      "branch": "main",
+      "modulesPath": "modules"
+    }
+  },
+  "installedModules": [
+    {
+      "manifest": {
+        "id": "site-banner",
+        "name": "بنر اصلی سایت",
+        "version": "1.2.0",
+        "author": "تیم سازه‌پرس",
+        "description": "اولین و کلیدی‌ترین ماژول برای نمایش بنر قهرمان (Hero Banner)، تصویر پس‌زمینه، تیتر، زیرتیتر و دکمه فراخوان در بالای وب‌سایت.",
+        "category": "هدر و بنر",
+        "rendererType": "site-banner",
+        "sourceType": "project-repo",
+        "changelog": "افزودن حالت دو ستونه ویراستاری و کنترل شفافیت لایه پس‌زمینه",
+        "releasedAt": "2026-12-01",
+        "settingsSchema": [
+          {
+            "key": "layout",
+            "label": "چیدمان بنر",
+            "type": "select",
+            "options": [
+              {
+                "label": "بنر تمام‌عرض با تصویر پس‌زمینه",
+                "value": "full-bleed"
+              },
+              {
+                "label": "چیدمان دو ستونه متن و تصویر",
+                "value": "split"
+              },
+              {
+                "label": "بنر تایپوگرافی مینیمال",
+                "value": "minimal"
+              }
+            ]
+          },
+          {
+            "key": "kicker",
+            "label": "برچسب بالای تیتر",
+            "type": "text",
+            "placeholder": "مثلاً: نسخه جدید پلتفرم ماژولار"
+          },
+          {
+            "key": "headline",
+            "label": "تیتر اصلی بنر",
+            "type": "text",
+            "placeholder": "تیتر جذاب صفحه اصلی"
+          },
+          {
+            "key": "subheadline",
+            "label": "متن توضیحی زیرتیتر",
+            "type": "textarea",
+            "placeholder": "توضیح کوتاه درباره ارزش پیشنهادی سایت"
+          },
+          {
+            "key": "ctaLabel",
+            "label": "متن دکمه اصلی",
+            "type": "text",
+            "placeholder": "شروع کنید"
+          },
+          {
+            "key": "ctaHref",
+            "label": "لینک دکمه اصلی",
+            "type": "url",
+            "placeholder": "#modules"
+          },
+          {
+            "key": "showSecondaryCta",
+            "label": "نمایش دکمه دوم",
+            "type": "toggle"
+          },
+          {
+            "key": "secondaryCtaLabel",
+            "label": "متن دکمه دوم",
+            "type": "text",
+            "placeholder": "مشاهده مستندات"
+          },
+          {
+            "key": "imageUrl",
+            "label": "تصویر بنر",
+            "type": "image",
+            "options": [
+              {
+                "label": "استودیو معماری و طراحی (پیش‌فرض)",
+                "value": "/src/assets/images/banner_hero_studio_1796917442616.jpg"
+              },
+              {
+                "label": "طراحی صنعتی و محصول",
+                "value": "/src/assets/images/article_editorial_one_1796917444085.jpg"
+              },
+              {
+                "label": "فضای کاری مدرن",
+                "value": "/src/assets/images/article_editorial_two_1796917444752.jpg"
+              }
+            ]
+          },
+          {
+            "key": "accentColor",
+            "label": "رنگ دکمه و المان تاکیدی",
+            "type": "color"
+          }
+        ],
+        "defaultConfig": {
+          "layout": "split",
+          "kicker": "معماری وب‌سایت ماژولار متصل به گیت‌هاب",
+          "headline": "سایت خود را مثل وردپرس با ماژول‌های تازه بسازید",
+          "subheadline": "هر قابلیت جدید را مستقیم از مخزن گیت‌هاب پروژه کشف، دانلود و تنها با یک کلیک روی وب‌سایت زنده خود فعال و شخصی‌سازی کنید.",
+          "ctaLabel": "مدیریت و افزودن ماژول",
+          "ctaHref": "#admin",
+          "showSecondaryCta": true,
+          "secondaryCtaLabel": "مشاهده ساختار ماژول‌ها",
+          "imageUrl": "/src/assets/images/banner_hero_studio_1796917442616.jpg",
+          "accentColor": "#1D4ED8"
+        }
+      },
+      "active": true,
+      "order": 0,
+      "installedAt": "2026-12-10T15:47:25.732Z",
+      "config": {
+        "layout": "split",
+        "kicker": "معماری وب‌سایت ماژولار متصل به گیت‌هاب",
+        "headline": "سایت خود را مثل وردپرس با ماژول‌های تازه بسازید",
+        "subheadline": "هر قابلیت جدید را مستقیم از مخزن گیت‌هاب پروژه کشف، دانلود و تنها با یک کلیک روی وب‌سایت زنده خود فعال و شخصی‌سازی کنید.",
+        "ctaLabel": "مدیریت و افزودن ماژول",
+        "ctaHref": "#admin",
+        "showSecondaryCta": true,
+        "secondaryCtaLabel": "مشاهده ساختار ماژول‌ها",
+        "imageUrl": "/src/assets/images/banner_hero_studio_1796917442616.jpg",
+        "accentColor": "#1D4ED8"
+      }
+    }
+  ],
+  "subscribers": []
+}

@@ -1,0 +1,44 @@
+{
+  "id": "pricing-plans",
+  "name": "جدول تعرفه‌ها و بسته‌ها",
+  "version": "1.3.0",
+  "author": "استودیو ویرا",
+  "description": "نمایش سه‌سطحی پلن‌های اشتراک یا خدمات با مشخصات شفاف، هایلایت پلن پیشنهادی و دکمه اقدام.",
+  "category": "فروش و تعرفه",
+  "rendererType": "pricing-plans",
+  "sourceType": "project-repo",
+  "changelog": "افزودن تنظیم عنوان پلن پیشنهادی و رنگ دکمه اقدام",
+  "releasedAt": "2026-12-06",
+  "settingsSchema": [
+    {
+      "key": "title",
+      "label": "عنوان بخش تعرفه‌ها",
+      "type": "text"
+    },
+    {
+      "key": "subtitle",
+      "label": "توضیح بالای جدول",
+      "type": "textarea"
+    },
+    {
+      "key": "currency",
+      "label": "واحد پول نمایشی",
+      "type": "select",
+      "options": [
+        { "label": "تومان", "value": "تومان" },
+        { "label": "دلار ($)", "value": "دلار" }
+      ]
+    },
+    {
+      "key": "highlightPro",
+      "label": "برجسته‌سازی پلن حرفه‌ای",
+      "type": "toggle"
+    }
+  ],
+  "defaultConfig": {
+    "title": "تعرفه خدمات و پشتیبانی سازمانی",
+    "subtitle": "ساختار شفاف برای تیم‌های کوچک تا سازمان‌هایی که مخازن اختصاصی ماژول دارند.",
+    "currency": "تومان",
+    "highlightPro": true
+  }
+}

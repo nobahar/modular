@@ -1,0 +1,6 @@
+{
+  "name": "سازه‌پرس | وب‌سایت ماژولار",
+  "description": "وب‌سایت ماژولار با قابلیت بررسی خودکار گیت‌هاب، دانلود و فعال‌سازی ماژول‌ها همراه با ماژول بنر سایت",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

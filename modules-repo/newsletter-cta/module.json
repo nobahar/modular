@@ -1,0 +1,40 @@
+{
+  "id": "newsletter-cta",
+  "name": "فرم خبرنامه و عضویت",
+  "version": "1.1.5",
+  "author": "تیم سازه‌پرس",
+  "description": "فرم ثبت ایمیل مخاطبان با اعتبارسنجی لحظه‌ای و ذخیره مستقیم مشترکین در سرور سایت.",
+  "category": "ارتباط با مخاطب",
+  "rendererType": "newsletter-cta",
+  "sourceType": "project-repo",
+  "changelog": "افزودن ثبت واقعی ایمیل در سرور و نمایش تاییدیه آنی",
+  "releasedAt": "2026-12-08",
+  "settingsSchema": [
+    {
+      "key": "title",
+      "label": "تیتر فرم عضویت",
+      "type": "text"
+    },
+    {
+      "key": "description",
+      "label": "توضیح کوتاه",
+      "type": "textarea"
+    },
+    {
+      "key": "buttonLabel",
+      "label": "متن دکمه ثبت",
+      "type": "text"
+    },
+    {
+      "key": "placeholder",
+      "label": "متن راهنمای فیلد ایمیل",
+      "type": "text"
+    }
+  ],
+  "defaultConfig": {
+    "title": "از انتشار ماژول‌های تازه باخبر شوید",
+    "description": "هر زمان ماژول جدیدی در مخزن گیت‌هاب پروژه منتشر شود، خلاصه تغییرات و راهنمای نصب را دریافت کنید.",
+    "buttonLabel": "عضویت در خبرنامه",
+    "placeholder": "name@company.com"
+  }
+}

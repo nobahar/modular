@@ -1,0 +1,70 @@
+{
+  "id": "stats-showcase",
+  "name": "نوار شاخص‌ها و دستاوردها",
+  "version": "1.0.4",
+  "author": "تیم سازه‌پرس",
+  "description": "نمایش ۴ شاخص کلیدی عملکرد، آمار پروژه و دستاوردهای کمی با ارقام هم‌تراز و خوانایی بالا.",
+  "category": "محتوا و مقالات",
+  "rendererType": "stats-showcase",
+  "sourceType": "project-repo",
+  "changelog": "بهینه‌سازی ارقام هم‌تراز (Tabular Figures) برای فارسی و انگلیسی",
+  "releasedAt": "2026-12-04",
+  "settingsSchema": [
+    {
+      "key": "heading",
+      "label": "عنوان نوار شاخص‌ها",
+      "type": "text"
+    },
+    {
+      "key": "metric1Value",
+      "label": "مقدار شاخص اول",
+      "type": "text"
+    },
+    {
+      "key": "metric1Label",
+      "label": "عنوان شاخص اول",
+      "type": "text"
+    },
+    {
+      "key": "metric2Value",
+      "label": "مقدار شاخص دوم",
+      "type": "text"
+    },
+    {
+      "key": "metric2Label",
+      "label": "عنوان شاخص دوم",
+      "type": "text"
+    },
+    {
+      "key": "metric3Value",
+      "label": "مقدار شاخص سوم",
+      "type": "text"
+    },
+    {
+      "key": "metric3Label",
+      "label": "عنوان شاخص سوم",
+      "type": "text"
+    },
+    {
+      "key": "metric4Value",
+      "label": "مقدار شاخص چهارم",
+      "type": "text"
+    },
+    {
+      "key": "metric4Label",
+      "label": "عنوان شاخص چهارم",
+      "type": "text"
+    }
+  ],
+  "defaultConfig": {
+    "heading": "آمار عملکرد معماری ماژولار در سال ۱۴۰۵",
+    "metric1Value": "۱.۸ ثانیه",
+    "metric1Label": "میانگین زمان نصب هر ماژول از گیت‌هاب",
+    "metric2Value": "۹۹.۹٪",
+    "metric2Label": "پایداری سایت هنگام فعال‌سازی افزونه‌ها",
+    "metric3Value": "۴۲ تیم",
+    "metric3Label": "تعداد تیم‌های متصل به مخزن ماژول‌ها",
+    "metric4Value": "صفر",
+    "metric4Label": "نیاز به بازنویسی کد هسته برای افزودن بخش جدید"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "featured-articles",
+  "name": "شبکه مقالات و مجله",
+  "version": "1.1.0",
+  "author": "تیم سازه‌پرس",
+  "description": "نمایش آخرین مقالات، یادداشت‌های تخصصی و گزارش‌های محصول به صورت شبکه‌ای منظم با دسته‌بندی و زمان مطالعه.",
+  "category": "محتوا و مقالات",
+  "rendererType": "featured-articles",
+  "sourceType": "project-repo",
+  "changelog": "پشتیبانی از تیتر بخش قابل ویرایش و حالت نمایش دو ستونه",
+  "releasedAt": "2026-12-03",
+  "settingsSchema": [
+    {
+      "key": "sectionTitle",
+      "label": "عنوان بخش مقالات",
+      "type": "text",
+      "placeholder": "تازه‌ترین نوشته‌ها و گزارش‌ها"
+    },
+    {
+      "key": "sectionSubtitle",
+      "label": "زیرتیتر بخش",
+      "type": "textarea"
+    },
+    {
+      "key": "showImages",
+      "label": "نمایش تصاویر شاخص مقالات",
+      "type": "toggle"
+    },
+    {
+      "key": "columns",
+      "label": "تعداد ستون‌ها در دسکتاپ",
+      "type": "select",
+      "options": [
+        { "label": "۲ ستون بزرگ", "value": "2" },
+        { "label": "۳ ستون منظم", "value": "3" }
+      ]
+    }
+  ],
+  "defaultConfig": {
+    "sectionTitle": "مجله مهندسی و طراحی محصول",
+    "sectionSubtitle": "یادداشت‌های فنی درباره توسعه ماژول‌های مستقل، استانداردسازی رابط کاربری و استقرار پیوسته از گیت‌هاب.",
+    "showImages": true,
+    "columns": "2"
+  }
+}
